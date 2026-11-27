@@ -7,7 +7,7 @@ cd Lab_06
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python app.py
+python main.py
 python -m pytest -q
 python -m black --check .
 python -m ruff check .
